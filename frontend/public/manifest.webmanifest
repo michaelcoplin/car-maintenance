@@ -1,0 +1,11 @@
+{
+  "name": "Car Maintenance Tracker",
+  "short_name": "Car Maintenance",
+  "description": "Maintenance and repair history for the household's vehicles",
+  "start_url": "/cars/",
+  "scope": "/cars/",
+  "display": "standalone",
+  "background_color": "#f4f6f9",
+  "theme_color": "#1e3a5f",
+  "icons": [{ "src": "/cars/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
