@@ -42,7 +42,7 @@ DynamoDB (single table, RETAIN), private versioned invoices bucket, SES from
 - `publish.ps1` ships the frontend only. After a `backend/` change run `cdk deploy CarMaintenanceTracker`.
 - `aws-cdk-lib` is pinned `<2.280` to match the installed CDK CLI.
 - Never use browser popups; use `ConfirmDialog`.
-- AWS: profile `coplin`, region `us-east-2`. Commit only when asked; own local repo, no remote yet.
+- AWS: profile `coplin`, region `us-east-2`. Commit only when asked. Remote `origin` is `https://github.com/michaelcoplin/car-maintenance.git`; work is committed and pushed straight to `main`.
 
 ## Commands
 
